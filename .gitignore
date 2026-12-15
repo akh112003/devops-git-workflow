@@ -1,0 +1,21 @@
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.bak
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Generated files
+node_modules/
+__pycache__/
