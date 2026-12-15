@@ -31,6 +31,7 @@ devops-git-workflow/
 ## Technologies Used
 
 - Git
+- Code Rabbit
 - GitHub
 - Bash
 - Ubuntu Linux
