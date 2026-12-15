@@ -1,7 +1,7 @@
 #!/bin/bash
 
 echo "================================"
-echo "       SYSTEM INFORMATION"
+echo "       UBUNTU SYSTEM INFORMATION REPORT"
 echo "================================"
 
 echo "Hostname: $(hostname)"
@@ -12,5 +12,7 @@ echo "Current Date: $(date)"
 
 echo "Disk Usage:"
 df -h /
+echo "CPU Information:"
+lscpu | grep "Model name" | head -n 1
 
 echo "================================"
