@@ -1,7 +1,7 @@
 #!/bin/bash
 
 echo "================================"
-echo "       SYSTEM INFORMATION"
+echo "       UBUNTU SYSTEM INFORMATION REPORT"
 echo "================================"
 
 echo "Hostname: $(hostname)"
