@@ -1,7 +1,7 @@
 #!/bin/bash
 
 echo "================================"
-echo "       SYSTEM INFORMATION"
+echo "       LINUX SYSTEM REPORT"
 echo "================================"
 
 echo "Hostname: $(hostname)"
